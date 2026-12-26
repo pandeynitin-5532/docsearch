@@ -1,0 +1,139 @@
+{
+  "total_cases": 12,
+  "retrieval_grounded_pass_rate": 1.0,
+  "citation_integrity_rate": 1.0,
+  "details": [
+    {
+      "id": "r01",
+      "question": "How do I use pattern matching in Python?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 6,
+      "latency_ms": 52.12,
+      "passed": true
+    },
+    {
+      "id": "r02",
+      "question": "How does asyncio TaskGroup manage concurrent tasks?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 4,
+      "latency_ms": 49.57,
+      "passed": true
+    },
+    {
+      "id": "r03",
+      "question": "How do I parse a TOML file using the standard library?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 6,
+      "latency_ms": 44.13,
+      "passed": true
+    },
+    {
+      "id": "r04",
+      "question": "How do dataclasses generate default values for mutable fields?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 6,
+      "latency_ms": 56.94,
+      "passed": true
+    },
+    {
+      "id": "r05",
+      "question": "How do I cache function results with functools?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 5,
+      "latency_ms": 60.65,
+      "passed": true
+    },
+    {
+      "id": "r06",
+      "question": "How do I handle ExceptionGroup with except*?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 4,
+      "latency_ms": 53.04,
+      "passed": true
+    },
+    {
+      "id": "r07",
+      "question": "What is free-threaded CPython in Python 3.13?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 6,
+      "latency_ms": 39.44,
+      "passed": true
+    },
+    {
+      "id": "r08",
+      "question": "What changed with f-strings in Python 3.12?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 6,
+      "latency_ms": 47.8,
+      "passed": true
+    },
+    {
+      "id": "r09",
+      "question": "How do I execute parameterized queries with sqlite3?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 3,
+      "latency_ms": 53.33,
+      "passed": true
+    },
+    {
+      "id": "r10",
+      "question": "How do I generate secure URL-safe tokens in Python?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 6,
+      "latency_ms": 46.17,
+      "passed": true
+    },
+    {
+      "id": "r11",
+      "question": "How do I run external commands with subprocess.run?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 5,
+      "latency_ms": 55.64,
+      "passed": true
+    },
+    {
+      "id": "r12",
+      "question": "How do I create an abstract base class with abc?",
+      "mode": "extractive_fallback",
+      "doc_hit": true,
+      "term_hit": true,
+      "valid_citations": true,
+      "citations_count": 5,
+      "latency_ms": 63.92,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# DocSearch — Resume Bullet Points (Verified Metrics Only)
+
+- **Built DocSearch**, a full-stack, version-aware Python documentation search engine (Python, FastAPI, React, Vite, SQLite/PostgreSQL, Docker) indexing **2,893 structured sections** across **Python 3.11, 3.12, and 3.13** from a polite BFS crawler with `robots.txt` enforcement, rate limiting, retries, and atomic resume checkpoints.
+- **Implemented search internals from scratch** — code-aware tokenizer, stemmer, field-boosted inverted index (**12,018 terms**), and Okapi BM25 achieving **6.18 ms p50** cold search latency (`12.83 ms p95`), plus a frequency-weighted **Trie** autocomplete averaging **0.07 ms** per query.
+- **Engineered Hybrid RRF retrieval** fusing BM25 with 256-dim `float32` dense vector embeddings (pluggable LSA / Ollama / SentenceTransformers + optional ChromaDB); evaluated on **55 curated queries** to achieve **0.9333 MRR** and **98.18% Recall@5**, outperforming BM25 (`0.9152` MRR) and Vector (`0.9273` MRR) individually.
+- **Designed a grounded RAG & version-diff pipeline** featuring indirect prompt-injection sanitization, Ollama LLM integration with transparent extractive fallback, **100% verified citation integrity** (`12/12` eval cases, zero fabricated markers), and side-by-side `difflib` comparisons across Python versions.
+- **Hardened & containerized backend** with Pydantic v2 validation, TTL LRU query caching (**45.3 req/s** at 8 concurrent workers), sliding-window rate limiting, security headers, **21 passing pytest tests**, Docker Compose, and GitHub Actions CI.

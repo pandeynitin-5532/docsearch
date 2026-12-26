@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment / secrets
+.env
+.env.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Runtime DB & raw HTML cache (processed docs & built index can be kept or rebuilt)
+data/raw/
+data/docsearch.db
+data/docsearch.db-*
+data/chroma/

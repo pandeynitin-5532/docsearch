@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-26T06:50:18.118484+00:00",
+  "index_stats": {
+    "total_docs": 2893,
+    "vocab_size": 12018,
+    "versions": [
+      "3.11",
+      "3.12",
+      "3.13"
+    ],
+    "categories": [
+      "general",
+      "library",
+      "reference",
+      "tutorial",
+      "whatsnew"
+    ],
+    "docs_by_version": {
+      "3.11": 876,
+      "3.12": 967,
+      "3.13": 1050
+    },
+    "avg_title_len": 3.95,
+    "avg_heading_len": 13.2,
+    "avg_body_len": 198.23
+  },
+  "build_stats": {
+    "total_docs": 2893,
+    "vocab_size": 12018,
+    "versions": [
+      "3.11",
+      "3.12",
+      "3.13"
+    ],
+    "categories": [
+      "general",
+      "library",
+      "reference",
+      "tutorial",
+      "whatsnew"
+    ],
+    "docs_by_version": {
+      "3.11": 876,
+      "3.12": 967,
+      "3.13": 1050
+    },
+    "avg_title_len": 3.95,
+    "avg_heading_len": 13.2,
+    "avg_body_len": 198.23,
+    "vector_count": 2893,
+    "vector_dim": 256,
+    "embedding_provider": "local_lsa",
+    "vector_backend": "numpy",
+    "trie_terms": 2142,
+    "bm25_build_seconds": 8.716,
+    "vector_build_seconds": 31.791,
+    "trie_build_seconds": 0.135,
+    "total_build_seconds": 40.751
+  },
+  "cold_search_latency": [
+    {
+      "mode": "bm25",
+      "requests": 45,
+      "avg_ms": 6.75,
+      "p50_ms": 6.18,
+      "p95_ms": 12.83,
+      "max_ms": 14.45
+    },
+    {
+      "mode": "vector",
+      "requests": 45,
+      "avg_ms": 25.23,
+      "p50_ms": 24.65,
+      "p95_ms": 32.12,
+      "max_ms": 36.35
+    },
+    {
+      "mode": "hybrid",
+      "requests": 45,
+      "avg_ms": 44.15,
+      "p50_ms": 43.5,
+      "p95_ms": 51.37,
+      "max_ms": 53.33
+    }
+  ],
+  "concurrent_hybrid_8_workers": {
+    "workers": 8,
+    "total_requests": 64,
+    "wall_time_sec": 1.412,
+    "throughput_rps": 45.33,
+    "p50_ms": 0.01,
+    "p95_ms": 702.93,
+    "cache_stats": {
+      "size": 15,
+      "max_size": 256,
+      "hits": 42,
+      "misses": 157,
+      "hit_rate": 0.2111
+    }
+  },
+  "autocomplete_trie": {
+    "queries": 150,
+    "avg_ms": 0.0734,
+    "p95_ms": 0.2593
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {"id": "r01", "question": "How do I use pattern matching in Python?", "version": "3.12", "expected_doc_paths": ["reference/compound_stmts.html", "tutorial/controlflow.html"], "expected_terms": ["match", "case", "pattern"]},
+  {"id": "r02", "question": "How does asyncio TaskGroup manage concurrent tasks?", "version": "3.12", "expected_doc_paths": ["library/asyncio-task.html", "whatsnew/3.11.html"], "expected_terms": ["task", "group", "async"]},
+  {"id": "r03", "question": "How do I parse a TOML file using the standard library?", "version": "3.12", "expected_doc_paths": ["library/tomllib.html"], "expected_terms": ["toml", "load"]},
+  {"id": "r04", "question": "How do dataclasses generate default values for mutable fields?", "version": "3.12", "expected_doc_paths": ["library/dataclasses.html"], "expected_terms": ["default_factory", "field", "dataclass"]},
+  {"id": "r05", "question": "How do I cache function results with functools?", "version": "3.12", "expected_doc_paths": ["library/functools.html"], "expected_terms": ["lru_cache", "cache"]},
+  {"id": "r06", "question": "How do I handle ExceptionGroup with except*?", "version": "3.11", "expected_doc_paths": ["tutorial/errors.html", "whatsnew/3.11.html", "library/exceptions.html"], "expected_terms": ["exception", "except"]},
+  {"id": "r07", "question": "What is free-threaded CPython in Python 3.13?", "version": "3.13", "expected_doc_paths": ["whatsnew/3.13.html"], "expected_terms": ["thread", "gil", "free"]},
+  {"id": "r08", "question": "What changed with f-strings in Python 3.12?", "version": "3.12", "expected_doc_paths": ["whatsnew/3.12.html", "reference/lexical_analysis.html"], "expected_terms": ["f-string", "701", "string"]},
+  {"id": "r09", "question": "How do I execute parameterized queries with sqlite3?", "version": "3.12", "expected_doc_paths": ["library/sqlite3.html"], "expected_terms": ["sqlite", "cursor", "execute"]},
+  {"id": "r10", "question": "How do I generate secure URL-safe tokens in Python?", "version": "3.12", "expected_doc_paths": ["library/secrets.html"], "expected_terms": ["token", "secret"]},
+  {"id": "r11", "question": "How do I run external commands with subprocess.run?", "version": "3.12", "expected_doc_paths": ["library/subprocess.html"], "expected_terms": ["subprocess", "run"]},
+  {"id": "r12", "question": "How do I create an abstract base class with abc?", "version": "3.12", "expected_doc_paths": ["library/abc.html"], "expected_terms": ["abstract", "abc"]}
+]
