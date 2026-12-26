@@ -1,6 +1,6 @@
-# DocSearch — System Architecture & Design
+# DocSearch  System Architecture & Design
 
-## High-Level Architecture
+## HighLevel Architecture
 
 DocSearch separates offline ingestion from online query serving so every user search stays fast, predictable, and traceable.
 
